@@ -1,0 +1,17 @@
+site_name: 开源软件开发实验文档
+site_description: MkDocs 静态文档自动部署实验
+site_author: 谢鑫
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 指南: guide.md
+  - API参考: api.md
